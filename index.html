@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Management Dashboard</title>
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <h1 class="text-2xl text-center p-5 bg-gray-700 text-white font-bold">USER MANAGEMENT DASHBOARD</h1>
+<!-- form for a post request  -->
+ <div class="bg-00 h-[35vh] w-full">
+    <h2 class=" text-xl  uppercase pt-2 pl-10 font-bold ">Add New User</h2>
+    <p id="loading" class="font-bold text-xl pl-2">Loading...</p>
+      <form id="userForm" class="pt-10 pl-30  ">
+        <span class=" font-semibold text-[3vh]">Name:</span>
+        <input id="name" class="border border-gray-400 w-[17vw] p-1 pl-3 bg-white rounded-xl" type="text" id="name" placeholder="type here..." required />
+         <span class="pl-5  font-semibold text-[3vh]">Email:</span>
+        <input id="email" class=" border border-gray-400 w-[17vw] p-1 pl-3 bg-white rounded-xl " type="email" id="email" placeholder="type here..." required />
+         <span class="pl-5 font-semibold text-[3vh]">Address:</span>
+        <input id="city" class="border border-gray-400 w-[17vw] p-1 pl-3 bg-white rounded-xl " type="text" id="city" placeholder="type here..." required />
+        <input class=" hover:bg-gray-700 hover:text-white border border-gray-400 p-2 bg-white  rounded-2xl relative left-15 font-medium" type="submit" placeholder="SUBMIT">
+ </form>
+ <div>
+  <button class=" border border-gray-400 hover:bg-gray-700 hover:text-white bg-white hover:bg-blue-300 h-[6.4vh] w-[5.5vw] rounded-2xl relative left-34 top-3 font-medium">EDIT</button>
+    <button id="reloadBtn" class="hover:bg-gray-700 hover:text-white border border-gray-400  p-1.5 bg-white font-medium rounded-2xl relative left-40 top-3">RELOAD</button>
+ </div>
+ </div>
+
+<div class="grid grid-cols-3 pl-10 pt-10 gap-10  ">
+    <div id="div-1" class=" border border-gray-400 bg-pink-100 rounded-3xl h-[30vh] w-[25vw]  pt-4 pl-4 ">
+       <h3 id="name-1">Leanne Graham</h3>
+       <p><strong>Email:</strong>Sincere@april.biz</p>
+       <p><strong>city:</strong>Gwenborough</p>
+        <div>
+            <button class=" p-2 rounded bg-green-400 edit-btn" data-id="1">EDIT</button>
+            <button  data-id="1" class=" dell-btn p-2 rounded bg-red-400 ">Delete</button>
+        </div>
+    </div>
+
+    <div id="div-2" class="rounded-3xl border border-gray-400 bg-pink-100 border h-[30vh] w-[25vw]  pt-4 pl-4">
+<h3  id="name-2">Ervin Howell</h3>
+<p><strong>Email:</strong>Shanna@melissa.tv</p>
+<p><strong>city:</strong>Wisokyburgh</p>
+ <div>
+            <button data-id="2" class=" edit-btn p-2 rounded bg-green-400 ">EDIT</button>
+            <button data-id="2" class=" dell-btn p-2 rounded bg-red-400 ">Delete</button>
+        </div>
+    </div>
+
+    <div id="div-3" class="rounded-3xl border border-gray-400 bg-pink-100 h-[30vh] w-[25vw]  pt-4 pl-4">
+        <h3  id="name-3">Clementine Bauch</h3>
+<p><strong>Email:</strong>Nathan@yesenia.net</p>
+<p><strong>city:</strong>McKenziehaven</p>
+ <div>
+            <button data-id="3" class="edit-btn p-2 rounded bg-green-400 ">EDIT</button>
+            <button data-id="3" class=" dell-btn p-2 rounded bg-red-400 ">Delete</button>
+        </div>
+    </div>
+
+    <div id="div-4" class="rounded-3xl border border-gray-400 bg-pink-100 h-[30vh] w-[25vw]  pt-4 pl-4">
+        <h3  id="name-4">Patricia Lebsack</h3>
+<p><strong>Email:</strong>Julianne.OConner@kory.org</p>
+<p><strong>city:</strong>South Elvis</p>
+ <div>
+            <button  data-id="4" class=" edit-btn p-2 rounded bg-green-400">EDIT</button>
+            <button data-id="4" class=" dell-btn p-2 rounded bg-red-400 ">Delete</button>
+        </div>
+    </div>
+
+    <div id="div-5" class=" rounded-3xlborder border-gray-400 bg-pink-100 h-[30vh] w-[25vw]  pt-4 pl-4">
+        <h3  id="name-5">Chelsey Dietrich</h3>
+<p><strong>Email:</strong>Lucio_Hettinger@annie.ca</p>
+<p><strong>city:</strong>Roscoeview</p>
+ <div>
+            <button data-id="5"  class="edit-btn p-2 rounded bg-green-400 " >EDIT</button>
+            <button data-id="5" class=" dell-btn p-2 rounded bg-red-400 ">Delete</button>
+        </div>
+    </div> 
+
+    <div id="div-6" class=" rounded-3xlborder border-gray-400 bg-pink-100 h-[30vh] w-[25vw]  pt-4 pl-4">
+        <h3  id="name-6">Mrs. Dennis Schulist</h3>
+<p><strong>Email:</strong>Karley_Dach@jasper.info</p>
+<p><strong>city:</strong>South Christy</p>
+ <div>
+            <button data-id="6" class=" edit-btn p-2 rounded bg-green-400 " >EDIT</button>
+            <button data-id="6" class=" dell-btn p-2 rounded bg-red-400 ">Delete</button>
+        </div>
+    </div>
+
+    <div id="div-7" class="rounded-3xl border border-gray-400 bg-pink-100 h-[30vh] w-[25vw]  pt-4 pl-4">
+        <h3  id="name-7">Kurtis Weissnat</h3>
+<p><strong>Email:</strong>Telly.Hoeger@billy.biz</p>
+<p><strong>city:</strong>Howemouth</p>
+ <div>
+            <button data-id="7" class=" edit-btn p-2 rounded bg-green-400 " >EDIT</button>
+            <button data-id="7" class=" dell-btn p-2 rounded bg-red-400 ">Delete</button>
+        </div>
+    </div>
+
+    <div id="div-8" class="rounded-3xl border border-gray-400 bg-pink-100 h-[30vh] w-[25vw]  pt-4 pl-4">
+        <h3  id="name-8">Nicholas Runolfsdottir V</h3>
+<p><strong>Email:</strong>Sherwood@rosamond.me</p>
+<p><strong>city:</strong>Aliyaview</p>
+ <div>
+            <button data-id="8" class="edit-btn p-2 rounded bg-green-400 ">EDIT</button>
+            <button data-id="8" class="dell-btn  p-2 rounded bg-red-400 ">Delete</button>
+        </div>
+    </div>
+    
+    <div id="div-9" class="rounded-3xl border border-gray-400 bg-pink-100 h-[30vh] w-[25vw]  pt-4 pl-4">
+        <h3  id="name-9">Glenna Reichert</h3>
+<p><strong>Email:</strong>Chaim_McDermott@dana.io</p>
+<p><strong>city:</strong> Bartholomebury</p>
+ <div>
+            <button data-id="9" class=" edit-btn p-2 rounded bg-green-400 " >EDIT</button>
+            <button data-id="9" class=" dell-btn p-2 rounded bg-red-400 ">Delete</button>
+        </div>
+    </div>
+
+    <div id="div-10" class=" rounded-3xl border border-gray-400 bg-pink-100 h-[30vh] w-[25vw]  pt-4 pl-4">
+        <h3  id="name-10">Clementina DuBuque</h3>
+<p><strong>Email:</strong>Rey.Padberg@karina.biz</p>
+<p><strong>city:</strong> Lebsackbury</p>
+ <div>
+            <button data-id="10" class="edit-btn p-2 rounded bg-green-400 " >EDIT</button>
+            <button data-id="10" class=" dell-btn p-2 rounded bg-red-400 ">Delete</button>
+        </div>
+    </div>
+<div id="div-11" class="relative bottom-5.5 " >
+    <h3 id="name-11"></h3>
+    <div>
+        <button data-id="11" class="edit-btn"></button>
+        <button data-id="11" class=" dell-btn"></button>
+    </div>
+</div>
+</div>
+    <script src="script.js"></script>
+</body>
+
+</html>
